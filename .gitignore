@@ -1,0 +1,8 @@
+.env
+logs/
+config/airflow.cfg
+DockerDesktopData/
+__pycache__/
+*.py[cod]
+*.log
+*.vhdx
